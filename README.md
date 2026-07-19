@@ -11,7 +11,7 @@ Have you ever played the **Wikipedia Game**, trying to click your way from "Cat"
 ### Installation
 1. Clone the repository and navigate to the directory:
    ```bash
-   git clone https://github.com/yourusername/wikipathfinder.git
+   git clone https://github.com/AmanModi0/WikiPathFinder.git
    cd wikipathfinder
    ```
 2. Set up a virtual environment and install requirements:
