@@ -4,4 +4,3 @@ __pycache__/
 *.pyc
 .DS_Store
 wikilinks.sqlite
-wikipedia_shortest_path_bot_prompt.md
